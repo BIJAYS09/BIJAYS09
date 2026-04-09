@@ -122,12 +122,6 @@ _Dec 2019 – Jan 2022_
 
 ---
 
-## 📊 GitHub Stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=BIJAYS09&show_icons=true)
-
----
-
 ## 🎯 Currently
 
 🚀 Building **Agentic AI systems & LLM orchestration frameworks**
