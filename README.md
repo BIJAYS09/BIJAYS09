@@ -37,6 +37,8 @@ _May 2026 – Aug 2026_
 **Tech:** Python, FastAPI, LangChain, NeMo Guardrails, LangSmith (Tracing & Evaluation), Prometheus, Grafana,
 Hybrid Search (BM25 -+- Semantic), Vector Databases, Sentence Transformers, PostgreSQL, Docker
 
+---
+
 ### 🔬 Research Assistant – Generative AI  
 **Institute for Employment Research (IAB), Germany**  
 _Oct 2024 – Present_
