@@ -21,6 +21,21 @@ Focused on building **production-ready AI systems**, including **RAG pipelines, 
 
 ## 💼 Experience
 
+### 🔬 AI Engineering Intern, 
+**IndieKidz GmbH Berlin, Germany**
+_May 2026 – Aug 2026_
+
+- Designed and deployed AI solutions integrating LLMs With prompt engineering, context window manage-
+  mentt and retrieval optimization across enterprise knowledge sources.
+- Designed and dpploycd AI assistants using Python and FastAPI, integrating LLM APIs with structured
+  outputs, streaming responses, cachmg, and cost optimization strategies to improve response accuracy and latency.
+- Implemented Al safety, validation, and monitoring pipelines, ensuring production-ready and secure AI systems.
+- Collaborated with stakeholders to translate business use cases into Al-driven solutions and prototypes.
+- Integrated third-party AI APIs and external services to automate business workflows, including content generation, data
+  enrichment, and internal tooling.
+**Tech Stack:** Python, FastAPI, LangChain, NeMo Guardrails, LangSmith (Tracing & Evaluation), Prometheus, Grafana,
+Hybrid Search (BM25 -+- Semantic), Vector Databases, Sentence Transformers, PostgreSQL, Docker
+
 ### 🔬 Research Assistant – Generative AI  
 **Institute for Employment Research (IAB), Germany**  
 _Oct 2024 – Present_
