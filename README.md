@@ -33,7 +33,8 @@ _May 2026 – Aug 2026_
 - Collaborated with stakeholders to translate business use cases into Al-driven solutions and prototypes.
 - Integrated third-party AI APIs and external services to automate business workflows, including content generation, data
   enrichment, and internal tooling.
-**Tech Stack:** Python, FastAPI, LangChain, NeMo Guardrails, LangSmith (Tracing & Evaluation), Prometheus, Grafana,
+  
+**Tech:** Python, FastAPI, LangChain, NeMo Guardrails, LangSmith (Tracing & Evaluation), Prometheus, Grafana,
 Hybrid Search (BM25 -+- Semantic), Vector Databases, Sentence Transformers, PostgreSQL, Docker
 
 ### 🔬 Research Assistant – Generative AI  
